@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:allowBackup="false"
+        android:label="Android 17 Unlock Port"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="Android 17 inspired unlock animation prototype for Samsung One UI." />
+        <meta-data android:name="xposedminversion" android:value="82" />
+    </application>
+</manifest>
